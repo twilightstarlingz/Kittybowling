@@ -11,7 +11,6 @@ License: MIT
 
 "Kenapa harus bowling? Karena kucing ku suka gelundung dulu."
 
-peringatan!
-karena sya miskin sekali jadi belum saya uji di Linux dan windows karena nggak punya laptop nya.. tapi udah di uji di termux
+peringatan!karena sya miskin sekali jadi belum saya uji di Linux dan windows karena nggak punya laptop nya.. tapi udah di uji di termux
 
 
